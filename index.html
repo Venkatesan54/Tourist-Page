@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <style>
+    .bg-image {
+      min-height: 100vh;
+      background-image: url("Images/boat.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      /* display: none; */
+    }
+
+    #blur-nav {
+      /* backdrop-filter: blur(10px); */
+      box-shadow: 0.3rem 0.3rem 1em;
+    }
+
+    .blog-page {
+      min-height: 100vh;
+      background-color: #ebf4f6;
+    }
+    #contact {
+      min-height: 60vh;
+    }
+
+    .page1 {
+      min-height: 80vh;
+      background-image: url("Images/wave.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    a:hover {
+      color: red;
+    }
+
+    .d-h {
+      min-height: 80vh;
+    }
+    #why {
+      min-height: 100vh;
+      background-color: #ebf4f6;
+    }
+    .c-h {
+      min-height: 10vh;
+    }
+    #footer{
+        min-height: 30vh;
+    }
+  </style>
+
+  <body>
+    <!-- HOME PAGE -->
+    <section id="home" class="bg-image">
+      <nav class="navbar navbar-expand-sm sticky-top" id="blur-nav">
+        <div class="container">
+          <a class="navbar-brand text-white" href="#">Travel.co</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mb-2 mb-lg-0 ms-auto">
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#home">HOME</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#blog">BLOG</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link text-white" href="#contact">CONTACTS</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#why">PAGE 1</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white" href="#footer">PAGE 3</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!-- HERO SECTION -->
+      <div class="container">
+        <div class="row px-5 py-5">
+          <div class="col-12 col-md-12 col-lg-6 p-0 p-lg-5 p-md-4">
+            <h1 class="text-white display-1">Travel</h1>
+            <p class="text-white fs-4">
+              Here are my favorite travel and adventure quotes, paired with
+              images from my journeys around the worldl.
+            </p>
+            <button class="btn btn-primary">Read more</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BLOG PAGE -->
+    <section id="blog" class="blog-page">
+      <div
+        class="container d-flex flex-column justify-content-center pt-5 pb-5"
+      >
+        <h2 class="text-center text-info">Start Your Journey</h2>
+        <p class="text-center lead fst-italic">
+          The most searched countries in March
+        </p>
+        <div class="row row-gap-3 mt-5">
+          <div class="col-lg-4 col-md-6 p-0 d-flex justify-content-center">
+            <div class="card rounded-0" style="width: 18rem; height: 18rem">
+              <img
+                src="./Images/santorini.png"
+                alt=""
+                class="card-img rounded-0"
+                height="250"
+              />
+              <div class="card-body">
+                <a class="text-decoration-none text-black fst-italic" href="#">
+                  <i class="fa-solid fa-location-crosshairs"></i>
+                  Santorini,Greece
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 p-0 d-flex justify-content-center">
+            <div class="card rounded-0" style="width: 18rem; height: 18rem">
+              <img
+                src="./Images/italy.png"
+                alt=""
+                class="card-img rounded-0"
+                height="250"
+              />
+              <div class="card-body">
+                <a class="text-decoration-none text-black fst-italic" href="#">
+                  <i class="fa-solid fa-location-crosshairs"></i> Vernazza,
+                  Italy
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 p-0 d-flex justify-content-center">
+            <div class="card rounded-0" style="width: 18rem; height: 18rem">
+              <img
+                src="./Images/san.png"
+                alt=""
+                class="card-img rounded-0"
+                height="250"
+              />
+              <div class="card-body">
+                <a class="text-decoration-none text-black fst-italic" href="#">
+                  <i class="fa-solid fa-location-crosshairs"></i> San Francisco
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 p-0 d-flex justify-content-center">
+            <div class="card rounded-0" style="width: 18rem; height: 18rem">
+              <img
+                src="./Images/Navagio.png"
+                alt=""
+                class="card-img rounded-0"
+                height="250"
+              />
+              <div class="card-body">
+                <a class="text-decoration-none text-black fst-italic" href="#">
+                  <i class="fa-solid fa-location-crosshairs"></i> Navagio,
+                  Greece
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 p-0 d-flex justify-content-center">
+            <div class="card rounded-0" style="width: 18rem; height: 18rem">
+              <img
+                src="./Images/thailand.png"
+                alt=""
+                class="card-img rounded-0"
+                height="250"
+              />
+              <div class="card-body">
+                <a class="text-decoration-none text-black fst-italic" href="#">
+                  <i class="fa-solid fa-location-crosshairs"></i> Ao Nang,
+                  Thailand
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6 p-0 d-flex justify-content-center">
+            <div class="card rounded-0" style="width: 18rem; height: 18rem">
+              <img
+                src="./Images/phi.png"
+                alt=""
+                class="card-img rounded-0"
+                height="250"
+              />
+              <div class="card-body">
+                <a class="text-decoration-none text-black fst-italic" href="#">
+                  <i class="fa-solid fa-location-crosshairs"></i> Phi Phi
+                  Islands, Thailand
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT PAGE -->
+    <section id="contact">
+      <div class="container">
+        <footer class="py-5">
+          <div class="row">
+            <h5>Browse Tours By Activity</h5>
+            <div class="col-6 col-lg-5 col-md-3 mb-3">
+              <ul class="nav flex-column justify-content-center h-100">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-primary"
+                    >Outdoor Activities</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-primary"
+                    >Cultural & Thematic Tours</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-primary"
+                    >Family Friendly Tours</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-primary"
+                    >Holiday & Seasonal Tours</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="col-6 col-lg-3 col-md-3 mb-3">
+              <ul class="nav flex-column justify-content-center h-100">
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-primary">City Tours</a>
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-primary"
+                    >Indulgence & Luxury Tours</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-primary"
+                    >Relaxation Tours</a
+                  >
+                </li>
+                <li class="nav-item mb-2">
+                  <a href="#" class="nav-link p-0 text-primary"
+                    >Wild & Adventure Tours</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="col-12 col-lg-4 col-md-6 mb-3">
+              <form>
+                <h5>Subscribe to our newsletter</h5>
+                <p>Subscribe for updates & promotions</p>
+                <div class="d-flex flex-column flex-sm-row w-100 gap-2">
+                  <label for="newsletter1" class="visually-hidden"
+                    >Email address</label
+                  >
+                  <input
+                    id="newsletter1"
+                    type="email"
+                    class="form-control w-100 rounded-0"
+                    placeholder="Email address"
+                  />
+                  <button class="btn btn-primary rounded-0" type="button">
+                    Submit
+                  </button>
+                </div>
+                <div class="d-flex mt-3 gap-3">
+                  <a href="#"
+                    ><i class="text-secondary fa-brands fa-facebook-f"></i
+                  ></a>
+                  <a href="#"
+                    ><i class="text-secondary fa-brands fa-twitter"></i
+                  ></a>
+                  <a href="#"
+                    ><i class="text-secondary fa-brands fa-instagram"></i
+                  ></a>
+                  <a href="#"
+                    ><i class="text-secondary fa-brands fa-youtube"></i
+                  ></a>
+                  <a href="#"
+                    ><i class="text-secondary fa-brands fa-google-plus-g"></i
+                  ></a>
+                </div>
+              </form>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+    <!-- PAGE1 -->
+    <section id="page-1" class="page1">
+      <div class="container bg-opacity-50">
+        <div class="row px-5 py-5 align-items-center d-h">
+          <div class="col-lg-6 blur">
+            <h1 class="display-6 fw-bold lh-1 mb-3 text-white">
+              Discount 10-30% Off
+            </h1>
+            <p class="fs-4 text-white">
+              Quickly design and customize responsive mobile-first sites with
+              Bootstrap, the world’s most popular front-end open source toolkit,
+              featuring Sass variables and mixins, responsive grid system,
+              extensive prebuilt components, and powerful JavaScript plugins.
+            </p>
+            <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+              <button
+                type="button"
+                class="btn btn-outline-light rounded-0 btn-lg px-4"
+              >
+                Default
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section id="why">
+      <div class="container pt-5 py-5">
+        <h3 class="text-center">Why Choose Us</h3>
+        <p class="pb-5 text-center">
+          The Gladdest Moment in human life, me thinks, is a departure into
+          unknown lands.
+        </p>
+        <div class="row g-3">
+          <div class="col-12 col-lg-6">
+            <div class="overflow-hidden h-100">
+              <img
+                src="./Images/boat.png"
+                alt=""
+                class="img-fluid w-100 h-100 object-fit-cover"
+              />
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="overflow-hidden h-100">
+                  <img
+                    src="./Images/italy.png"
+                    class="img-fluid w-100 h-100 object-fit-cover"
+                    alt=""
+                  />
+                </div>
+              </div>
+              <div class="col-6">
+                <div
+                  class="overflow-hidden h-100 d-flex flex-column justify-content-center align-items-center bg-white"
+                >
+                  <a href=""
+                    ><i
+                      class="fa-regular fa-map"
+                      style="font-size: 2rem; height: 20px"
+                    ></i
+                  ></a>
+                  <h3 class="text-center">Passionate Travel</h3>
+                  <p class="text-center">
+                    Duis mollis, est non commodo luctus nisi erat porttitor
+                    ligula eget lacinia
+                  </p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div
+                  class="overflow-hidden h-100 d-flex flex-column justify-content-center align-items-center bg-white"
+                >
+                  <a href=""
+                    ><i
+                      class="fa-solid fa-earth-americas"
+                      style="font-size: 2rem; height: 20px"
+                    ></i
+                  ></a>
+                  <h3 class="text-center">Passionate Travel</h3>
+                  <p class="text-center">
+                    Duis mollis, est non commodo luctus nisi erat porttitor
+                    ligula eget lacinia
+                  </p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="overflow-hidden h-100">
+                  <img
+                    src="./Images/italy.png"
+                    class="img-fluid w-100 h-100 object-fit-cover"
+                    alt=""
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <section id="footer" class="bg-dark">
+      <footer class="pt-5">
+        <h5 class="text-white text-center mb-lg-5">Travel.co</h5>
+        <ul class="nav justify-content-center mb-3">
+          <li class="nav-item">
+            <a href="#" class="ms-2"><i class="text-white fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="ms-2"><i class="text-white fa-brands fa-twitter"></i></a>
+            <a href="#" class="ms-2"><i class="text-white fa-brands fa-instagram"></i></a>
+            <a href="#" class="ms-2"><i class="text-white fa-brands fa-youtube"></i></a>
+            <a href="#" class="ms-2"><i class="text-white fa-brands fa-google-plus-g"></i></a>
+          </li>
+        </ul>
+        <p class="text-center text-white">Travel makes one modest.You see what a tiny place you occupy in the world</p>
+      </footer>
+    </section>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
